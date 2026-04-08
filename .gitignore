@@ -65,3 +65,6 @@ cython_debug/
 .cursorindexingignore
 
 .idea/
+
+hw_04_test_data/books.csv
+hw_04_test_data/users.json
